@@ -1,0 +1,47 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E. Midhun Karthick | Portfolio</title>
+</head>
+
+<body style="font-family: Arial; margin: 40px;">
+
+    <h1>E. Midhun Karthick 👨‍💻</h1>
+    <p><b>Python Intern | Technical Student</b></p>
+
+    <hr>
+
+    <h2>About Me</h2>
+    <p>
+        I am a technical student and Python intern passionate about learning
+        programming and building real-world applications.
+        I am currently improving my Python skills and working on beginner-level projects.
+    </p>
+
+    <h2>Skills</h2>
+    <ul>
+        <li>Python Programming</li>
+        <li>Loops & Conditional Statements</li>
+        <li>Basic HTML</li>
+        <li>Problem Solving</li>
+    </ul>
+
+    <h2>Projects</h2>
+    <ul>
+        <li>Python Quiz Application</li>
+        <li>Ohm's Law Verification using Python</li>
+        <li>Basic Calculator Program</li>
+    </ul>
+
+    <h2>Internship</h2>
+    <p>Python Internship – Top Skill Academy, Puducherry</p>
+
+    <h2>Contact</h2>
+    <p>Email: midhunkarthick2007@gmail.com</p>
+    <p>LinkedIn: https://www.linkedin.com/in/e-midhun-karthick-635768328?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app</p>
+    <p>GitHub: https://github.com/midhunka</p>
+
+</body>
+</html>
